@@ -299,6 +299,7 @@ The following tools can be used to visualize genomic data or for constructing cu
 
 ## Database Access
 
+- [CatalystScience](https://catalystai.bio/science.html?utm_source=github&utm_medium=community&utm_campaign=sci_2612) - Desktop research assistant for literature review, public database lookup and analysis.
 - [Entrez Direct: E-utilities on the UNIX command line](http://www.ncbi.nlm.nih.gov/books/NBK179288/) - UNIX command line tools to access NCBI's databases programmatically. Instructions to install and examples are found in the link.
 
 ## Resources
