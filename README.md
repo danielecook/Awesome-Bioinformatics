@@ -300,6 +300,8 @@ The following tools can be used to visualize genomic data or for constructing cu
 ## Database Access
 
 - [Entrez Direct: E-utilities on the UNIX command line](http://www.ncbi.nlm.nih.gov/books/NBK179288/) - UNIX command line tools to access NCBI's databases programmatically. Instructions to install and examples are found in the link.
+- [clinicaltrials-gov-biotech-studies-mcp](https://github.com/theluckystrike/clinicaltrials-gov-biotech-studies-mcp) - MCP server for querying ClinicalTrials.gov v2 biotech and clinical studies, sponsors, interventions, and outcomes with a hosted endpoint.
+- [fda-drug-device-recalls-openfda-mcp](https://github.com/theluckystrike/fda-drug-device-recalls-openfda-mcp) - MCP server for querying openFDA drug and medical device recalls and enforcement reports with a hosted endpoint.
 
 ## Resources
 
