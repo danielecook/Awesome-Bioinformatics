@@ -41,6 +41,7 @@ A curated list of awesome Bioinformatics software, resources, and libraries. Mos
 - [Visualization](#visualization)
   - [Genome Browsers / Gene Diagrams](#genome-browsers--gene-diagrams)
   - [Circos Related](#circos-related)
+  - [Scientific Illustrations and Vector Icons](#scientific-illustrations-and-vector-icons)
 - [Database Access](#database-access)
 - [Resources](#resources)
   - [Becoming a Bioinformatician](#becoming-a-bioinformatician)
@@ -301,6 +302,10 @@ The following tools can be used to visualize genomic data or for constructing cu
 - **J-Circos** - A Java application for doing interactive work with circos plots. [ [paper-2014](https://pubmed.ncbi.nlm.nih.gov/25540184) | [web](http://www.australianprostatecentre.org/research/software/jcircos) ]
 - **[rCircos](https://bitbucket.org/henryhzhang/rcircos/src/master/)** - R package for circular plots. [ [paper-2013](https://pubmed.ncbi.nlm.nih.gov/23937229) | [web](http://watson.nci.nih.gov/cran_mirror/web/packages/RCircos/index.html) ]
 - **[fujiplot](https://github.com/mkanai/fujiplot)** - A circos representation of multiple GWAS results. [ [paper-2018](https://www.nature.com/articles/s41588-018-0047-6) ]
+
+### Scientific Illustrations and Vector Icons
+
+- **[Free Scientific Icons (BioSVG)](https://github.com/xinyao27/free-scientific-icons)** - 2,600+ open-license biology and medical vector icons (CC0/MIT/CC-BY, no ShareAlike), 1-click transparent PNG copy, plus free genetic pedigree SVG and sample-size calculators. [ [web](https://biosvg.com) ]
 
 ## Database Access
 
