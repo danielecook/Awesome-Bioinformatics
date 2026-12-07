@@ -38,6 +38,7 @@ A curated list of awesome Bioinformatics software, resources, and libraries. Mos
   - [Annotation](#annotation)
 - [Long-read sequencing](#long-read-sequencing)
   - [Long-read Assembly](#long-read-assembly)
+- [Synthetic Biology](#synthetic-biology)
 - [Visualization](#visualization)
   - [Genome Browsers / Gene Diagrams](#genome-browsers--gene-diagrams)
   - [Circos Related](#circos-related)
@@ -272,6 +273,12 @@ The following items allow for scalable genomic analysis by introducing specializ
 - **[flye](https://github.com/fenderglass/Flye)** - De novo assembler for single molecule sequencing reads using repeat graphs.
 - **[hifiasm](https://github.com/chhylp123/hifiasm)** - A haplotype-resolved assembler for accurate Hifi reads.
 - **[wtdbg2](https://github.com/ruanjue/wtdbg2)** - A fuzzy Bruijn graph approach to long noisy reads assembly
+
+## Synthetic Biology
+
+Tools for designing and simulating genetic circuits.
+
+* [SynBio Studio](https://github.com/jorgegn29/Synbio-studio) - Open-source, offline-first IDE for synthetic biology that treats genetic circuits as code.
 
 ## Visualization
 
