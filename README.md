@@ -243,6 +243,7 @@ The following items allow for scalable genomic analysis by introducing specializ
 
 #### Tools
 
+- **[ColabMDA](https://github.com/paulshamrat/ColabMDA)** - Command-line Python framework for protein homology modeling, point-mutation preparation, resume-safe OpenMM molecular dynamics, and comparative trajectory analysis across Google Colab and Linux/HPC GPUs. [ [web](https://paulshamrat.github.io/ColabMDA/) ]
 - **[cyvcf](https://github.com/arq5x/cyvcf)** - A port of [pyVCF](https://github.com/jamescasbon/PyVCF) using Cython for speed.
 - **[cyvcf2](https://github.com/brentp/cyvcf2)** - Cython + HTSlib == fast VCF parsing; even faster parsing than pyVCF. [ [paper-2017](https://pubmed.ncbi.nlm.nih.gov/28165109) | [web](https://brentp.github.io/cyvcf2) ]
 - **[polars-bio](https://github.com/biodatageeks/polars-bio)** - Python library for blazing-fast genomic interval operations and genomic file formats I/O on Polars DataFrames [ [paper-2025](https://doi.org/10.1093/bioinformatics/btaf640) | [ [web](https://biodatageeks.org/polars-bio/) ] ]
