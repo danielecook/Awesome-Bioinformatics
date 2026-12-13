@@ -133,6 +133,7 @@ Package suites gather software packages and installation tools for specific lang
 - **[bcbio-nextgen](https://github.com/chapmanb/bcbio-nextgen)** - Batteries included genomic analysis pipeline for variant and RNA-Seq analysis, structural variant calling, annotation, and prediction. [ [web](https://bcbio-nextgen.readthedocs.io) ]
 - **[R-Peridot](https://github.com/pentalpha/r-peridot)** - Customizable pipeline for differential expression analysis with an intuitive GUI. [ [web](http://www.bioinformatics-brazil.org/r-peridot) ]
 - **[ngs-preprocess](https://github.com/fmalmeida/ngs-preprocess)** - A pipeline for preprocessing short and long sequencing reads, built with Nextflow. [ [web](https://ngs-preprocess.readthedocs.io/en/latest/?badge=latest) ]
+- **[bio-pipelines](https://github.com/jonatas/bio-pipelines)** - Declarative in-database bioprocess compiler, 4th-order Runge-Kutta (RK4) cascade digital twin, and Pareto swarm explorer powered by `pg_bio` and PostgreSQL.
 
 ### Sequence Processing
 
@@ -155,6 +156,7 @@ The following items allow for scalable genomic analysis by introducing specializ
 
 - **[Hail](https://github.com/hail-is/hail)** - Scalable genomic analysis.
 - **[GLNexus](https://github.com/dnanexus-rnd/GLnexus)** - Scalable gVCF merging and joint variant calling for population sequencing projects. [ [paper-2018](https://www.biorxiv.org/content/10.1101/343970v1.abstract) ]
+- **[pg_bio](https://github.com/jonatas/pg_bio)** - High-performance PostgreSQL extension written in Rust (`pgrx`) providing sequence alignment, 3D Z-order spatial indexing for PDB/mmCIF protein structures, ESM vector embeddings, Foldseek 3Di structural homology, and in-database bioprocess kinetics.
 
 ### Sequence Alignment
 
