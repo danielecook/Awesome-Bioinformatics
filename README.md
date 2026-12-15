@@ -273,6 +273,12 @@ The following items allow for scalable genomic analysis by introducing specializ
 - **[hifiasm](https://github.com/chhylp123/hifiasm)** - A haplotype-resolved assembler for accurate Hifi reads.
 - **[wtdbg2](https://github.com/ruanjue/wtdbg2)** - A fuzzy Bruijn graph approach to long noisy reads assembly
 
+## Molecular Cloning
+
+Tools for planning cloning experiments: plasmid maps, primer design and simulation of the construct.
+
+- **[Klados](https://github.com/Reismehlsamen/klados)** - Desktop application for plasmid maps, primer design (Primer3), restriction analysis with virtual gels, cloning simulation (ligation, Gibson/HiFi, Golden Gate, PCR) and Sanger read verification. [ [web](https://klados.eu) ]
+
 ## Visualization
 
 ### Genome Browsers / Gene Diagrams
