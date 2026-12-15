@@ -327,6 +327,7 @@ The following tools can be used to visualize genomic data or for constructing cu
 
 - [Awesome-alternative-splicing](https://github.com/HussainAther/awesome-alternative-splicing) - List of resources on alternative splicing including software, databases, and other tools.
 - [Awesome AI-based Protein Design](https://github.com/opendilab/awesome-AI-based-protein-design) - A collection of research papers for AI-based protein design.
+- [ERA (Epigenetic Reprogramming Atlas)](https://github.com/Vera-Genetics/ERA) - An open-source scientific database for longevity, epigenetic reprogramming, and cellular rejuvenation research. [ [web](https://eradb.org) 
 
 ### Sequencing
 
