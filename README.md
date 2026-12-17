@@ -188,6 +188,7 @@ The following items allow for scalable genomic analysis by introducing specializ
 - **[GATK](https://github.com/broadgsa/gatk)** - Variant Discovery in High-Throughput Sequencing Data. [ [web](https://software.broadinstitute.org/gatk) ]
 - **[Octopus](https://github.com/luntergroup/octopus)** - A polymorphic bayesian genotyping model with wide applicability. [ [paper-2021](https://www.nature.com/articles/s41587-021-00861-3) ]
 - **[bcftools](https://github.com/samtools/bcftools)** - samtools/bcftools are a suite of tools for manipulating NGS data and can be used to call variants. [ [paper-2009](https://pubmed.ncbi.nlm.nih.gov/19505943) | [web](http://htslib.org) ]
+- **[genokeeper](https://github.com/genokeeper/genokeeper)** - Personal whole-genome analysis on an Apple-silicon Mac: 30x FASTQ to GRCh38 DeepVariant calls, each genotype graded by error rates measured on Genome in a Bottle, then ClinVar, carrier, pharmacogenomic and polygenic findings. Reads from an original DNBSEQ-T7 run only (Illumina not yet). Research and educational use only; not a medical device. [ [web](https://genokeeper.github.io/genokeeper/) ]
 
 #### Structural variant callers
 
