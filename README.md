@@ -243,6 +243,7 @@ The following items allow for scalable genomic analysis by introducing specializ
 
 #### Tools
 
+- **[Conjecture Lab](https://github.com/LBD-Literature-Based-Discovery/conjecture-lab)** - Open-source (Apache-2.0) Python workbench and stdio MCP server for dry-lab auditing of 270 biological conjectures with Bayesian bits/$ falsification, Voss FFT periodicity detection, retro-backbone VIA-align red-teaming, and cross-section resonance mapping. [ [web](https://lbd-literature-based-discovery.github.io/conjecture-lab/) ]
 - **[cyvcf](https://github.com/arq5x/cyvcf)** - A port of [pyVCF](https://github.com/jamescasbon/PyVCF) using Cython for speed.
 - **[cyvcf2](https://github.com/brentp/cyvcf2)** - Cython + HTSlib == fast VCF parsing; even faster parsing than pyVCF. [ [paper-2017](https://pubmed.ncbi.nlm.nih.gov/28165109) | [web](https://brentp.github.io/cyvcf2) ]
 - **[polars-bio](https://github.com/biodatageeks/polars-bio)** - Python library for blazing-fast genomic interval operations and genomic file formats I/O on Polars DataFrames [ [paper-2025](https://doi.org/10.1093/bioinformatics/btaf640) | [ [web](https://biodatageeks.org/polars-bio/) ] ]
