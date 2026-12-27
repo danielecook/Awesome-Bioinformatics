@@ -292,7 +292,8 @@ The following tools can be used to visualize genomic data or for constructing cu
 - **[pileup.js](https://github.com/hammerlab/pileup.js)** - JavaScript library that can be used to generate interactive and highly customizable web-based genome browsers. [ [paper-2016](https://pubmed.ncbi.nlm.nih.gov/27153605) ]
 - **[scribl](https://github.com/chmille4/Scribl)** - JavaScript library for drawing canvas-based gene diagrams. [ [paper-2012](https://pubmed.ncbi.nlm.nih.gov/23172864) | [web](http://chmille4.github.io/Scribl) ]
 - **Lucid Align** - A modern sequence alignment viewer. [ [web](https://lucidalign.com) ]
-
+- **[Tree of Life](https://github.com/SmileyHell/tree-of-life) - Offline phylogenetic tree explorer (~2.4M Open Tree of Life & NCBI taxa) for Windows and Android with typo-tolerant search, pairwise MRCA analysis, batch name resolution, and NHX/iTOL/Newick exports.
+  
 ### Circos Related
 
 - **[Circos](https://github.com/vigsterkr/circos)** - Perl package for circular plots, which are well suited for genomic rearrangements. [ [paper-2009](https://pubmed.ncbi.nlm.nih.gov/19541911) | [web](http://circos.ca) ]
