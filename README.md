@@ -213,6 +213,7 @@ The following items allow for scalable genomic analysis by introducing specializ
 - **[vcfanno](https://github.com/brentp/vcfanno)** - Annotate a VCF with other VCFs/BEDs/tabixed files. [ [paper-2016](https://pubmed.ncbi.nlm.nih.gov/27250555) ]
 - **[vcflib](https://github.com/vcflib/vcflib)** - A C++ library for parsing and manipulating VCF files.
 - **[vcftools](https://github.com/vcftools/vcftools)** - VCF manipulation and statistics (e.g. linkage disequilibrium, allele frequency, Fst). [ [paper-2011](https://pubmed.ncbi.nlm.nih.gov/21653522) ]
+- **[VariantGlance](https://github.com/Priyesh000/Variant-Glance)** - Local, Docker-based browser app for searching human VCF calls with plain-English queries and inspecting optional BAM reads in IGV.
 
 ### GFF BED File Utilities
 
