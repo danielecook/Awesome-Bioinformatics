@@ -240,6 +240,7 @@ The following items allow for scalable genomic analysis by introducing specializ
 - **[cruzdb](https://github.com/brentp/cruzdb)** - Pythonic access to the UCSC Genome database. [ [paper-2013](https://academic.oup.com/bioinformatics/article/29/23/3003/248468) ]
 - **[pyensembl](https://github.com/openvax/pyensembl)** - Pythonic Access to the Ensembl database. [ [web](https://pyensembl.readthedocs.io/en/latest/pyensembl.html) ]
 - **[bioservices](https://github.com/cokelaer/bioservices)** - Access to Biological Web Services from Python. [ [paper-2013](https://academic.oup.com/bioinformatics/article/29/24/3241/194040) [web](http://bioservices.readthedocs.io) ]
+- **[pubbias](https://github.com/pubbias/pubbias-agent-starter)** - Zero-dependency Python SDK and CLI for auditing NIH ClinicalTrials.gov interventional trial denominators, 5-Tier PubMed/EuropePMC primary-result reconciliation, and explicit-denominator Bayesian publication-bias shrinkage. [ [paper-2026](https://doi.org/10.5281/zenodo.25664438) | [web](https://pubbias.com) ]
 
 #### Tools
 
