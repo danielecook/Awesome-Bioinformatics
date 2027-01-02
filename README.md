@@ -382,6 +382,7 @@ The following tools can be used to visualize genomic data or for constructing cu
 - [BioinformaticsGRX](https://bioinformaticsgrx.es/) - A community of bioinformaticians based in Granada, Spain
 - [Comunidad de Desarolladores de Software en Bioinformática](https://comunidadbioinfo.github.io/) - A community of bioinformaticians centered in Latin America
 - [COMBINE](https://combine.org.au/) - An Austrialian group for bioinformatics students
+- [HealthMeetups Biotech & Bioinformatics](https://healthmeetups.com/conferences/biotech/) - Public calendar of computational biology and biotech conferences (including ISMB/ECCB and BIO) plus local compbio meetups, with free .ics feeds.
 
 ## License
 
